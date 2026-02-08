@@ -1,0 +1,127 @@
+import type { Doctor, Patient, Appointment } from "./types"
+
+export const sampleDoctors: Doctor[] = [
+  {
+    id: "d1",
+    firstName: "Sarah",
+    lastName: "Chen",
+    specialization: "Cardiology",
+    email: "s.chen@clinic.com",
+    phone: "(555) 101-2001",
+  },
+  {
+    id: "d2",
+    firstName: "James",
+    lastName: "Wilson",
+    specialization: "Orthopedics",
+    email: "j.wilson@clinic.com",
+    phone: "(555) 101-2002",
+  },
+  {
+    id: "d3",
+    firstName: "Maria",
+    lastName: "Garcia",
+    specialization: "Dermatology",
+    email: "m.garcia@clinic.com",
+    phone: "(555) 101-2003",
+  },
+  {
+    id: "d4",
+    firstName: "David",
+    lastName: "Kim",
+    specialization: "Neurology",
+    email: "d.kim@clinic.com",
+    phone: "(555) 101-2004",
+  },
+]
+
+export const samplePatients: Patient[] = [
+  {
+    id: "p1",
+    firstName: "Alice",
+    lastName: "Johnson",
+    dateOfBirth: "1985-03-15",
+    email: "alice.j@email.com",
+    phone: "(555) 201-3001",
+  },
+  {
+    id: "p2",
+    firstName: "Bob",
+    lastName: "Martinez",
+    dateOfBirth: "1992-07-22",
+    email: "bob.m@email.com",
+    phone: "(555) 201-3002",
+  },
+  {
+    id: "p3",
+    firstName: "Carol",
+    lastName: "Thompson",
+    dateOfBirth: "1978-11-08",
+    email: "carol.t@email.com",
+    phone: "(555) 201-3003",
+  },
+  {
+    id: "p4",
+    firstName: "Daniel",
+    lastName: "Lee",
+    dateOfBirth: "2000-01-30",
+    email: "daniel.l@email.com",
+    phone: "(555) 201-3004",
+  },
+  {
+    id: "p5",
+    firstName: "Eva",
+    lastName: "Nguyen",
+    dateOfBirth: "1995-06-12",
+    email: "eva.n@email.com",
+    phone: "(555) 201-3005",
+  },
+]
+
+export const sampleAppointments: Appointment[] = [
+  {
+    id: "a1",
+    doctorId: "d1",
+    patientId: "p1",
+    date: "2026-02-10",
+    time: "09:00",
+    status: "scheduled",
+    notes: "Annual heart check-up",
+  },
+  {
+    id: "a2",
+    doctorId: "d2",
+    patientId: "p2",
+    date: "2026-02-10",
+    time: "10:30",
+    status: "scheduled",
+    notes: "Knee pain follow-up",
+  },
+  {
+    id: "a3",
+    doctorId: "d3",
+    patientId: "p3",
+    date: "2026-02-09",
+    time: "14:00",
+    status: "completed",
+    notes: "Skin rash examination",
+  },
+  {
+    id: "a4",
+    doctorId: "d4",
+    patientId: "p4",
+    date: "2026-02-08",
+    time: "11:00",
+    status: "cancelled",
+    notes: "Migraine consultation",
+  },
+  {
+    id: "a5",
+    doctorId: "d1",
+    patientId: "p5",
+    date: "2026-02-11",
+    time: "15:30",
+    status: "scheduled",
+    notes: "Blood pressure monitoring",
+  },
+]
